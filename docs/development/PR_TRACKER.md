@@ -13,3 +13,4 @@
 | 9 | Dependency management and security checks | Phase 1: Repository Foundation | `feature/pr-9-dependency-security` | Merged |
 | 10 | Initial integration tests | Phase 1: Repository Foundation | `feature/pr-10-initial-tests` | Merged |
 | 11 | FastAPI application architecture improvements | Phase 2: Backend Engineering | `feature/pr-11-fastapi-architecture` | Merged |
+| 12 | API validation improvements | Phase 2: Backend Engineering | `feature/pr-12-api-validation` | Merged |
