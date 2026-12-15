@@ -99,3 +99,4 @@
 | 95 | Environment-specific configuration | Phase 10: Production Readiness | `feature/pr-95-env-config` | Merged |
 | 96 | Backup and recovery procedures | Phase 10: Production Readiness | `feature/pr-96-backup-recovery` | Merged |
 | 97 | Operational monitoring | Phase 10: Production Readiness | `feature/pr-97-operational-monitoring` | Merged |
+| 98 | API documentation | Phase 10: Production Readiness | `feature/pr-98-api-docs` | Merged |
