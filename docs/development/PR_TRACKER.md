@@ -69,3 +69,4 @@
 | 65 | Time-based analytics | Phase 7: Reporting and Analytics | `feature/pr-65-time-analytics` | Merged |
 | 66 | Camera performance analytics | Phase 7: Reporting and Analytics | `feature/pr-66-camera-analytics` | Merged |
 | 67 | Report filtering | Phase 7: Reporting and Analytics | `feature/pr-67-report-filtering` | Merged |
+| 68 | Report download security | Phase 7: Reporting and Analytics | `feature/pr-68-report-security` | Merged |
