@@ -35,3 +35,4 @@
 | 31 | Camera manager improvements | Phase 4: Live Surveillance | `feature/pr-31-camera-manager` | Merged |
 | 32 | RTSP connection reliability | Phase 4: Live Surveillance | `feature/pr-32-rtsp-reliability` | Merged |
 | 33 | Camera configuration validation | Phase 4: Live Surveillance | `feature/pr-33-camera-validation` | Merged |
+| 34 | Stream processor optimization | Phase 4: Live Surveillance | `feature/pr-34-stream-processor` | Merged |
