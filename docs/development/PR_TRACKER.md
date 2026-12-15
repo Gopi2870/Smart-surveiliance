@@ -17,3 +17,4 @@
 | 13 | Database connection management | Phase 2: Backend Engineering | `feature/pr-13-db-connection` | Merged |
 | 14 | SQLAlchemy query optimization | Phase 2: Backend Engineering | `feature/pr-14-query-optimization` | Merged |
 | 15 | Database migration infrastructure | Phase 2: Backend Engineering | `feature/pr-15-db-migrations` | Merged |
+| 16 | CRUD service improvements | Phase 2: Backend Engineering | `feature/pr-16-crud-improvements` | Merged |
