@@ -19,3 +19,4 @@
 | 15 | Database migration infrastructure | Phase 2: Backend Engineering | `feature/pr-15-db-migrations` | Merged |
 | 16 | CRUD service improvements | Phase 2: Backend Engineering | `feature/pr-16-crud-improvements` | Merged |
 | 17 | Pagination and filtering | Phase 2: Backend Engineering | `feature/pr-17-pagination-filtering` | Merged |
+| 18 | API rate limiting | Phase 2: Backend Engineering | `feature/pr-18-rate-limiting` | Merged |
