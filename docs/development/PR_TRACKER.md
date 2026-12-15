@@ -54,3 +54,4 @@
 | 50 | Security regression testing | Phase 5: Authentication and Security | `feature/pr-50-security-tests` | Merged |
 | 51 | Incident lifecycle management | Phase 6: Incidents and Alerts | `feature/pr-51-incident-lifecycle` | Merged |
 | 52 | Incident classification | Phase 6: Incidents and Alerts | `feature/pr-52-incident-classification` | Merged |
+| 53 | Incident filtering and search | Phase 6: Incidents and Alerts | `feature/pr-53-incident-filtering` | Merged |
