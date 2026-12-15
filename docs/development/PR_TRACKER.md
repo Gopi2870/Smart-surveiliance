@@ -97,3 +97,4 @@
 | 93 | Frontend production build optimization | Phase 10: Production Readiness | `feature/pr-93-frontend-docker` | Merged |
 | 94 | CI/CD GitHub Actions | Phase 10: Production Readiness | `feature/pr-94-github-actions` | Merged |
 | 95 | Environment-specific configuration | Phase 10: Production Readiness | `feature/pr-95-env-config` | Merged |
+| 96 | Backup and recovery procedures | Phase 10: Production Readiness | `feature/pr-96-backup-recovery` | Merged |
