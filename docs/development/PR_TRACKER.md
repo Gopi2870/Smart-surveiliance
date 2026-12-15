@@ -33,3 +33,4 @@
 | 29 | AI pipeline performance benchmarking | Phase 3: AI Computer Vision | `feature/pr-29-ai-benchmark` | Merged |
 | 30 | Computer vision regression testing | Phase 3: AI Computer Vision | `feature/pr-30-cv-tests` | Merged |
 | 31 | Camera manager improvements | Phase 4: Live Surveillance | `feature/pr-31-camera-manager` | Merged |
+| 32 | RTSP connection reliability | Phase 4: Live Surveillance | `feature/pr-32-rtsp-reliability` | Merged |
