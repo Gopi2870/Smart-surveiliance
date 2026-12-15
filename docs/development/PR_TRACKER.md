@@ -15,3 +15,4 @@
 | 11 | FastAPI application architecture improvements | Phase 2: Backend Engineering | `feature/pr-11-fastapi-architecture` | Merged |
 | 12 | API validation improvements | Phase 2: Backend Engineering | `feature/pr-12-api-validation` | Merged |
 | 13 | Database connection management | Phase 2: Backend Engineering | `feature/pr-13-db-connection` | Merged |
+| 14 | SQLAlchemy query optimization | Phase 2: Backend Engineering | `feature/pr-14-query-optimization` | Merged |
