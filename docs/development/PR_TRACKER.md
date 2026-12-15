@@ -94,3 +94,4 @@
 | 90 | Reliability and regression testing | Phase 9: Performance and Quality | `feature/pr-90-quality-report` | Merged |
 | 91 | Docker configuration | Phase 10: Production Readiness | `feature/pr-91-docker-config` | Merged |
 | 92 | Backend deployment configuration | Phase 10: Production Readiness | `feature/pr-92-backend-docker` | Merged |
+| 93 | Frontend production build optimization | Phase 10: Production Readiness | `feature/pr-93-frontend-docker` | Merged |
