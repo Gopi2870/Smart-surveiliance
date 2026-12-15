@@ -48,3 +48,4 @@
 | 44 | Role-based access control | Phase 5: Authentication and Security | `feature/pr-44-rbac` | Merged |
 | 45 | Admin permission enforcement | Phase 5: Authentication and Security | `feature/pr-45-admin-guard` | Merged |
 | 46 | Secure file upload validation | Phase 5: Authentication and Security | `feature/pr-46-upload-validation` | Merged |
+| 47 | Secure media file access | Phase 5: Authentication and Security | `feature/pr-47-media-access` | Merged |
