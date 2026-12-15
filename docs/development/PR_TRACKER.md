@@ -41,3 +41,4 @@
 | 37 | Stream reconnection handling | Phase 4: Live Surveillance | `feature/pr-37-reconnection` | Merged |
 | 38 | Multi-camera resource management | Phase 4: Live Surveillance | `feature/pr-38-resource-pool` | Merged |
 | 39 | Recording lifecycle improvements | Phase 4: Live Surveillance | `feature/pr-39-recording-lifecycle` | Merged |
+| 40 | Live surveillance integration tests | Phase 4: Live Surveillance | `feature/pr-40-live-surveillance-tests` | Merged |
