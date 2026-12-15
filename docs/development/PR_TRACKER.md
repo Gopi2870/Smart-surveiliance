@@ -85,3 +85,4 @@
 | 81 | Backend profiling | Phase 9: Performance and Quality | `feature/pr-81-backend-profiling` | Merged |
 | 82 | Database performance optimization | Phase 9: Performance and Quality | `feature/pr-82-db-performance` | Merged |
 | 83 | Frontend rendering optimization | Phase 9: Performance and Quality | `feature/pr-83-frontend-perf` | Merged |
+| 84 | AI resource utilization improvements | Phase 9: Performance and Quality | `feature/pr-84-ai-utilization` | Merged |
