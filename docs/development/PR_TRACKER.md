@@ -56,3 +56,4 @@
 | 52 | Incident classification | Phase 6: Incidents and Alerts | `feature/pr-52-incident-classification` | Merged |
 | 53 | Incident filtering and search | Phase 6: Incidents and Alerts | `feature/pr-53-incident-filtering` | Merged |
 | 54 | Alert configuration improvements | Phase 6: Incidents and Alerts | `feature/pr-54-alert-config` | Merged |
+| 55 | Alert dispatch reliability | Phase 6: Incidents and Alerts | `feature/pr-55-alert-dispatch` | Merged |
