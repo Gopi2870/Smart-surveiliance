@@ -79,3 +79,4 @@
 | 75 | Incident history improvements | Phase 8: Frontend Engineering | `feature/pr-75-incident-history` | Merged |
 | 76 | Camera management UI improvements | Phase 8: Frontend Engineering | `feature/pr-76-camera-ui` | Merged |
 | 77 | Notification center improvements | Phase 8: Frontend Engineering | `feature/pr-77-notification-ui` | Merged |
+| 78 | Reports center improvements | Phase 8: Frontend Engineering | `feature/pr-78-reports-ui` | Merged |
