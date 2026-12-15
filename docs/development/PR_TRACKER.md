@@ -51,3 +51,4 @@
 | 47 | Secure media file access | Phase 5: Authentication and Security | `feature/pr-47-media-access` | Merged |
 | 48 | CORS and security header review | Phase 5: Authentication and Security | `feature/pr-48-security-headers` | Merged |
 | 49 | Audit logging improvements | Phase 5: Authentication and Security | `feature/pr-49-audit-logging` | Merged |
+| 50 | Security regression testing | Phase 5: Authentication and Security | `feature/pr-50-security-tests` | Merged |
