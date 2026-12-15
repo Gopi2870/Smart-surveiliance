@@ -42,3 +42,4 @@
 | 38 | Multi-camera resource management | Phase 4: Live Surveillance | `feature/pr-38-resource-pool` | Merged |
 | 39 | Recording lifecycle improvements | Phase 4: Live Surveillance | `feature/pr-39-recording-lifecycle` | Merged |
 | 40 | Live surveillance integration tests | Phase 4: Live Surveillance | `feature/pr-40-live-surveillance-tests` | Merged |
+| 41 | JWT authentication improvements | Phase 5: Authentication and Security | `feature/pr-41-jwt-improvements` | Merged |
