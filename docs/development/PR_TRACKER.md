@@ -29,3 +29,4 @@
 | 25 | Detection confidence configuration | Phase 3: AI Computer Vision | `feature/pr-25-confidence-config` | Merged |
 | 26 | Bounding box and detection formatting | Phase 3: AI Computer Vision | `feature/pr-26-detection-formatting` | Merged |
 | 27 | Detection result persistence | Phase 3: AI Computer Vision | `feature/pr-27-result-persistence` | Merged |
+| 28 | AI inference error handling | Phase 3: AI Computer Vision | `feature/pr-28-inference-errors` | Merged |
