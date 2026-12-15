@@ -9,3 +9,4 @@
 | 5 | Frontend configuration improvements | Phase 1: Repository Foundation | `feature/pr-5-frontend-config` | Merged |
 | 6 | Centralized logging | Phase 1: Repository Foundation | `feature/pr-6-centralized-logging` | Merged |
 | 7 | Exception handling improvements | Phase 1: Repository Foundation | `feature/pr-7-exception-handling` | Merged |
+| 8 | API response standardization | Phase 1: Repository Foundation | `feature/pr-8-api-response` | Merged |
