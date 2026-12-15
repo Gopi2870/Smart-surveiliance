@@ -7,3 +7,4 @@
 | 3 | Environment variable management | Phase 1: Repository Foundation | `feature/pr-3-env-management` | Merged |
 | 4 | Backend configuration improvements | Phase 1: Repository Foundation | `feature/pr-4-backend-config` | Merged |
 | 5 | Frontend configuration improvements | Phase 1: Repository Foundation | `feature/pr-5-frontend-config` | Merged |
+| 6 | Centralized logging | Phase 1: Repository Foundation | `feature/pr-6-centralized-logging` | Merged |
