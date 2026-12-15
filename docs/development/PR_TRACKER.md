@@ -59,3 +59,4 @@
 | 55 | Alert dispatch reliability | Phase 6: Incidents and Alerts | `feature/pr-55-alert-dispatch` | Merged |
 | 56 | Notification management | Phase 6: Incidents and Alerts | `feature/pr-56-notification-management` | Merged |
 | 57 | Notification history | Phase 6: Incidents and Alerts | `feature/pr-57-notification-history` | Merged |
+| 58 | Incident assignment and review workflow | Phase 6: Incidents and Alerts | `feature/pr-58-incident-review` | Merged |
