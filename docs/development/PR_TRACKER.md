@@ -66,3 +66,4 @@
 | 62 | Detection statistics | Phase 7: Reporting and Analytics | `feature/pr-62-detection-stats` | Merged |
 | 63 | Incident analytics | Phase 7: Reporting and Analytics | `feature/pr-63-incident-analytics` | Merged |
 | 64 | Dashboard metrics optimization | Phase 7: Reporting and Analytics | `feature/pr-64-dashboard-metrics` | Merged |
+| 65 | Time-based analytics | Phase 7: Reporting and Analytics | `feature/pr-65-time-analytics` | Merged |
