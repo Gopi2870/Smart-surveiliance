@@ -91,3 +91,4 @@
 | 87 | Automated test coverage improvements | Phase 9: Performance and Quality | `feature/pr-87-test-coverage` | Merged |
 | 88 | Static analysis and linting | Phase 9: Performance and Quality | `feature/pr-88-linting` | Merged |
 | 89 | End-to-end testing | Phase 9: Performance and Quality | `feature/pr-89-e2e-tests` | Merged |
+| 90 | Reliability and regression testing | Phase 9: Performance and Quality | `feature/pr-90-quality-report` | Merged |
