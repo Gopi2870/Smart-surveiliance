@@ -75,3 +75,4 @@
 | 71 | React architecture improvements | Phase 8: Frontend Engineering | `feature/pr-71-react-architecture` | Merged |
 | 72 | Dashboard component optimization | Phase 8: Frontend Engineering | `feature/pr-72-dashboard-optimization` | Merged |
 | 73 | Live detection UI improvements | Phase 8: Frontend Engineering | `feature/pr-73-live-detection-ui` | Merged |
+| 74 | Multi-camera monitoring interface | Phase 8: Frontend Engineering | `feature/pr-74-multicam-grid` | Merged |
