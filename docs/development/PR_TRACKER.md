@@ -45,3 +45,4 @@
 | 41 | JWT authentication improvements | Phase 5: Authentication and Security | `feature/pr-41-jwt-improvements` | Merged |
 | 42 | Token expiration and revocation | Phase 5: Authentication and Security | `feature/pr-42-token-revocation` | Merged |
 | 43 | Password security improvements | Phase 5: Authentication and Security | `feature/pr-43-password-policy` | Merged |
+| 44 | Role-based access control | Phase 5: Authentication and Security | `feature/pr-44-rbac` | Merged |
