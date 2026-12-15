@@ -62,3 +62,4 @@
 | 58 | Incident assignment and review workflow | Phase 6: Incidents and Alerts | `feature/pr-58-incident-review` | Merged |
 | 59 | Duplicate alert prevention | Phase 6: Incidents and Alerts | `feature/pr-59-alert-dedup` | Merged |
 | 60 | Incident and notification integration tests | Phase 6: Incidents and Alerts | `feature/pr-60-incident-notification-tests` | Merged |
+| 61 | PDF report generation improvements | Phase 7: Reporting and Analytics | `feature/pr-61-pdf-reports` | Merged |
