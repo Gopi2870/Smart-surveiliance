@@ -77,3 +77,4 @@
 | 73 | Live detection UI improvements | Phase 8: Frontend Engineering | `feature/pr-73-live-detection-ui` | Merged |
 | 74 | Multi-camera monitoring interface | Phase 8: Frontend Engineering | `feature/pr-74-multicam-grid` | Merged |
 | 75 | Incident history improvements | Phase 8: Frontend Engineering | `feature/pr-75-incident-history` | Merged |
+| 76 | Camera management UI improvements | Phase 8: Frontend Engineering | `feature/pr-76-camera-ui` | Merged |
