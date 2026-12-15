@@ -88,3 +88,4 @@
 | 84 | AI resource utilization improvements | Phase 9: Performance and Quality | `feature/pr-84-ai-utilization` | Merged |
 | 85 | Memory management | Phase 9: Performance and Quality | `feature/pr-85-memory-management` | Merged |
 | 86 | Concurrent request handling | Phase 9: Performance and Quality | `feature/pr-86-concurrency` | Merged |
+| 87 | Automated test coverage improvements | Phase 9: Performance and Quality | `feature/pr-87-test-coverage` | Merged |
