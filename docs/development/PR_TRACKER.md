@@ -92,3 +92,4 @@
 | 88 | Static analysis and linting | Phase 9: Performance and Quality | `feature/pr-88-linting` | Merged |
 | 89 | End-to-end testing | Phase 9: Performance and Quality | `feature/pr-89-e2e-tests` | Merged |
 | 90 | Reliability and regression testing | Phase 9: Performance and Quality | `feature/pr-90-quality-report` | Merged |
+| 91 | Docker configuration | Phase 10: Production Readiness | `feature/pr-91-docker-config` | Merged |
