@@ -38,3 +38,4 @@
 | 34 | Stream processor optimization | Phase 4: Live Surveillance | `feature/pr-34-stream-processor` | Merged |
 | 35 | MJPEG streaming improvements | Phase 4: Live Surveillance | `feature/pr-35-mjpeg-streaming` | Merged |
 | 36 | Camera health monitoring | Phase 4: Live Surveillance | `feature/pr-36-camera-health` | Merged |
+| 37 | Stream reconnection handling | Phase 4: Live Surveillance | `feature/pr-37-reconnection` | Merged |
