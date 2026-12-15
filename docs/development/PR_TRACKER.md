@@ -11,3 +11,4 @@
 | 7 | Exception handling improvements | Phase 1: Repository Foundation | `feature/pr-7-exception-handling` | Merged |
 | 8 | API response standardization | Phase 1: Repository Foundation | `feature/pr-8-api-response` | Merged |
 | 9 | Dependency management and security checks | Phase 1: Repository Foundation | `feature/pr-9-dependency-security` | Merged |
+| 10 | Initial integration tests | Phase 1: Repository Foundation | `feature/pr-10-initial-tests` | Merged |
