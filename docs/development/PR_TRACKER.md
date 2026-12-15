@@ -71,3 +71,4 @@
 | 67 | Report filtering | Phase 7: Reporting and Analytics | `feature/pr-67-report-filtering` | Merged |
 | 68 | Report download security | Phase 7: Reporting and Analytics | `feature/pr-68-report-security` | Merged |
 | 69 | Export functionality improvements | Phase 7: Reporting and Analytics | `feature/pr-69-export-service` | Merged |
+| 70 | Reporting regression tests | Phase 7: Reporting and Analytics | `feature/pr-70-reporting-tests` | Merged |
