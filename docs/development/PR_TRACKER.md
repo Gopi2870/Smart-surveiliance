@@ -61,3 +61,4 @@
 | 57 | Notification history | Phase 6: Incidents and Alerts | `feature/pr-57-notification-history` | Merged |
 | 58 | Incident assignment and review workflow | Phase 6: Incidents and Alerts | `feature/pr-58-incident-review` | Merged |
 | 59 | Duplicate alert prevention | Phase 6: Incidents and Alerts | `feature/pr-59-alert-dedup` | Merged |
+| 60 | Incident and notification integration tests | Phase 6: Incidents and Alerts | `feature/pr-60-incident-notification-tests` | Merged |
