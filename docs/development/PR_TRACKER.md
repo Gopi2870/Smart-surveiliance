@@ -23,3 +23,4 @@
 | 19 | Background task processing | Phase 2: Backend Engineering | `feature/pr-19-background-tasks` | Merged |
 | 20 | Backend integration testing | Phase 2: Backend Engineering | `feature/pr-20-backend-tests` | Merged |
 | 21 | YOLOv8 model loader improvements | Phase 3: AI Computer Vision | `feature/pr-21-model-loader` | Merged |
+| 22 | Model configuration management | Phase 3: AI Computer Vision | `feature/pr-22-model-config` | Merged |
