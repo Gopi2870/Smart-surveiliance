@@ -27,3 +27,4 @@
 | 23 | Image inference optimization | Phase 3: AI Computer Vision | `feature/pr-23-image-inference` | Merged |
 | 24 | Video inference optimization | Phase 3: AI Computer Vision | `feature/pr-24-video-inference` | Merged |
 | 25 | Detection confidence configuration | Phase 3: AI Computer Vision | `feature/pr-25-confidence-config` | Merged |
+| 26 | Bounding box and detection formatting | Phase 3: AI Computer Vision | `feature/pr-26-detection-formatting` | Merged |
