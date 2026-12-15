@@ -47,3 +47,4 @@
 | 43 | Password security improvements | Phase 5: Authentication and Security | `feature/pr-43-password-policy` | Merged |
 | 44 | Role-based access control | Phase 5: Authentication and Security | `feature/pr-44-rbac` | Merged |
 | 45 | Admin permission enforcement | Phase 5: Authentication and Security | `feature/pr-45-admin-guard` | Merged |
+| 46 | Secure file upload validation | Phase 5: Authentication and Security | `feature/pr-46-upload-validation` | Merged |
