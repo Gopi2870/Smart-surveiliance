@@ -21,3 +21,4 @@
 | 17 | Pagination and filtering | Phase 2: Backend Engineering | `feature/pr-17-pagination-filtering` | Merged |
 | 18 | API rate limiting | Phase 2: Backend Engineering | `feature/pr-18-rate-limiting` | Merged |
 | 19 | Background task processing | Phase 2: Backend Engineering | `feature/pr-19-background-tasks` | Merged |
+| 20 | Backend integration testing | Phase 2: Backend Engineering | `feature/pr-20-backend-tests` | Merged |
