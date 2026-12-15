@@ -1,8 +1,8 @@
-import { formatDetectionLabel, getDetectionColor } from '../detectionOverlay';
-import { getCameraGridColumns } from '../gridLayout';
-import { isValidCameraSource } from '../cameraValidation';
-import { formatUnreadCount } from '../notificationFormatters';
-import { getAriaStatusLabel } from '../a11y';
+import { formatDetectionLabel, getDetectionColor } from './detectionOverlay';
+import { getCameraGridColumns } from './gridLayout';
+import { isValidCameraSource } from './cameraValidation';
+import { formatUnreadCount } from './notificationFormatters';
+import { getAriaStatusLabel } from './a11y';
 
 export function runPhase8SmokeChecks(): boolean {
   const labelOk = formatDetectionLabel({ label: 'person', confidence: 0.9, bbox: [0, 0, 10, 10] }) === 'person (90%)';
