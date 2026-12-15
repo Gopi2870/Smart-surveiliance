@@ -73,3 +73,4 @@
 | 69 | Export functionality improvements | Phase 7: Reporting and Analytics | `feature/pr-69-export-service` | Merged |
 | 70 | Reporting regression tests | Phase 7: Reporting and Analytics | `feature/pr-70-reporting-tests` | Merged |
 | 71 | React architecture improvements | Phase 8: Frontend Engineering | `feature/pr-71-react-architecture` | Merged |
+| 72 | Dashboard component optimization | Phase 8: Frontend Engineering | `feature/pr-72-dashboard-optimization` | Merged |
