@@ -25,3 +25,4 @@
 | 21 | YOLOv8 model loader improvements | Phase 3: AI Computer Vision | `feature/pr-21-model-loader` | Merged |
 | 22 | Model configuration management | Phase 3: AI Computer Vision | `feature/pr-22-model-config` | Merged |
 | 23 | Image inference optimization | Phase 3: AI Computer Vision | `feature/pr-23-image-inference` | Merged |
+| 24 | Video inference optimization | Phase 3: AI Computer Vision | `feature/pr-24-video-inference` | Merged |
