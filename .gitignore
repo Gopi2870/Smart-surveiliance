@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Runtime Uploads, Reports & Media
+uploads/
+backend/uploads/
+backend/reports/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+!frontend/public/*.png
+!frontend/public/*.jpg
+!frontend/src/assets/*
+
+# Large AI Model Weights (downloaded automatically by ultralytics)
+*.pt
+*.onnx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
