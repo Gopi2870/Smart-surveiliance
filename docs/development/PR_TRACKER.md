@@ -36,3 +36,4 @@
 | 32 | RTSP connection reliability | Phase 4: Live Surveillance | `feature/pr-32-rtsp-reliability` | Merged |
 | 33 | Camera configuration validation | Phase 4: Live Surveillance | `feature/pr-33-camera-validation` | Merged |
 | 34 | Stream processor optimization | Phase 4: Live Surveillance | `feature/pr-34-stream-processor` | Merged |
+| 35 | MJPEG streaming improvements | Phase 4: Live Surveillance | `feature/pr-35-mjpeg-streaming` | Merged |
