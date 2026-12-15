@@ -5,3 +5,4 @@
 | 1 | Upload complete existing Smart Surveillance System Pro | Phase 1: Repository Foundation | `feature/pr-1-initial-upload` | Merged |
 | 2 | Repository structure and configuration cleanup | Phase 1: Repository Foundation | `feature/pr-2-repo-cleanup` | Merged |
 | 3 | Environment variable management | Phase 1: Repository Foundation | `feature/pr-3-env-management` | Merged |
+| 4 | Backend configuration improvements | Phase 1: Repository Foundation | `feature/pr-4-backend-config` | Merged |
